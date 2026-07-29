@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix School Management System",
+  "description": "Comprehensive School Management System with English and Khmer language support, student and teacher management, attendance tracking, grades, fees, and schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
